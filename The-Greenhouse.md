@@ -1,15 +1,15 @@
 
 # Our Current Greenhouse
-Our current greenhouse is in our kitchen.
+Our current greenhouse is in our kitchen.  It is on the backside of our [M2 MakerMade CNC frame](https://makermade.com/collections/all/category_cnc-kit).  Perhaps this is an unusual arrangement.  For now, it works.
 
 ![CNC view](images/cnc_side.jpg)
 
-Use what we have is what I thought about when I decided to use the backend of the [M2 MakerMade CNC frame](https://makermade.com/collections/all/category_cnc-kit).  After all, we had finished our van conversion...I couldn't think what else I wanted to CNC that might cut my hand off...so...
 
-
-The greenhouse is 8 feet in length.
+The greenhouse is 8 feet in length.  It is covered with a silver-lined tarp I bought at Home Depot.
 
 ![back view](images/greenhouse_back.jpeg)
+
+Inside there is a [TBD DIMENSIONS] bench that holds the plant.  There is currently only one plant in a 3 gallon fabric pot.
 
 Moving right along....
 ## The Innards
